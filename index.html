@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Хлебная карусель — пекарня № 1</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="index-page">
+
+<header class="header">
+<a href="index.html"><img src="img/logo.png" alt="Хлебная карусель" class="logo"></a>
+<nav class="menu">
+  <a href="catalog.html">Каталог</a>
+  <a href="about.html">О пекарне</a>
+  <a href="index.html#reviews">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+</nav>
+<div class="header-actions">
+  <a href="cart.html" class="cart-link" title="Корзина">
+    🛒<span class="cart-badge" id="cart-badge">0</span>
+  </a>
+  <a class="btn btn-header" href="login.html">Вход</a>
+  <button class="btn btn-outline btn-small" id="logout-btn" style="display:none">Выход</button>
+</div>
+</header>
+
+<section class="hero">
+<div>
+  <div class="badges">
+    <span class="badge badge-yellow">Свежее</span>
+    <span class="badge badge-violet">Хрустящее</span>
+  </div>
+  <h1>ПЕЧЁМ<br><span class="accent">С ДУШОЙ</span></h1>
+  <p class="hero-sub">Артизанский хлеб и выпечка ручной работы в самом сердце Оренбурга</p>
+  <a class="btn" href="catalog.html">Заказать сейчас</a>
+  <a class="btn btn-outline" href="catalog.html" style="margin-left:10px">Каталог</a>
+</div>
+<div class="hero-photo">
+  <img id="slider-img" src="img/hero.jpg" alt="Выпечка">
+  <button class="slider-btn slider-prev" id="slider-prev">‹</button>
+  <button class="slider-btn slider-next" id="slider-next">›</button>
+  <div class="hero-chip">
+    <b>Багет столичный</b><br>
+    <small>ХИТ НЕДЕЛИ</small> <span class="price">89 ₽</span>
+  </div>
+</div>
+</section>
+
+<section class="section">
+<h2>Хиты недели</h2>
+<div class="grid" id="hits"></div>
+</section>
+
+<div class="banner">
+<div>Свежие партии — каждые 2 часа</div>
+<span>7:00 — 21:00 · без выходных</span>
+</div>
+
+<section class="section" id="reviews">
+<h2>Отзывы гостей</h2>
+<div class="grid" id="reviews-grid"></div>
+</section>
+
+<footer class="footer">
+<div class="footer-cols">
+  <div>
+    <h4>Пекарня</h4>
+    <a href="catalog.html">Каталог</a><br>
+    <a href="about.html">О нас</a><br>
+    <a href="contacts.html">Доставка и оплата</a>
+  </div>
+  <div>
+    <h4>Контакты</h4>
+    <span style="color:var(--muted);font-size:15px">
+      +7 (3532) 55-14-88<br>
+      hello@hkarusel.ru<br>
+      ул. Пролетарская, 14, Оренбург<br>
+      Ежедневно 7:00–21:00
+    </span>
+  </div>
+  <div>
+    <h4>О пекарне</h4>
+    <a href="about.html">История</a><br>
+    <a href="about.html">Принципы</a><br>
+    <a href="about.html">Наш путь</a>
+  </div>
+</div>
+<div class="footer-watermark">ХЛЕБНАЯ КАРУСЕЛЬ</div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

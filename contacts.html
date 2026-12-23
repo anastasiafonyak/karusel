@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты — Хлебная карусель</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="contacts-page">
+
+<header class="header">
+<a href="index.html"><img src="img/logo.png" alt="Хлебная карусель" class="logo"></a>
+<nav class="menu">
+  <a href="catalog.html">Каталог</a>
+  <a href="about.html">О пекарне</a>
+  <a href="index.html#reviews">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+</nav>
+<div class="header-actions">
+  <a href="cart.html" class="cart-link" title="Корзина">
+    🛒<span class="cart-badge" id="cart-badge">0</span>
+  </a>
+  <a class="btn btn-header" href="login.html">Вход</a>
+  <button class="btn btn-outline btn-small" id="logout-btn" style="display:none">Выход</button>
+</div>
+</header>
+
+<section class="section" style="padding-bottom:0">
+<h2>Контакты</h2>
+</section>
+
+<div class="contacts-layout">
+<div>
+  <div class="map">
+    <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A0fa93e9b5cde317e1e3197534bdbc1215e28f1cf8bfd88607f5bb036078bb2ff&width=100%&height=400&lang=ru_RU&scroll=true"></script>
+  </div>
+  <div style="margin-top:18px;color:var(--muted)">
+    <b style="color:var(--dark)">ул. Пролетарская, 14, Оренбург</b><br><br>
+    +7 (3532) 55-14-88<br><br>
+    hello@hkarusel.ru<br><br>
+    Ежедневно 7:00–21:00
+  </div>
+</div>
+
+<form id="review-form">
+  <h2>Оставить отзыв</h2>
+  <label>Ваше имя</label>
+  <input type="text" id="rev-name" placeholder="Анна" required>
+  <label>E-mail</label>
+  <input type="email" id="rev-email" placeholder="anna@mail.ru">
+  <label>Ваша оценка</label>
+  <select id="rev-rating">
+    <option value="5">★★★★★ — отлично</option>
+    <option value="4">★★★★ — хорошо</option>
+    <option value="3">★★★ — нормально</option>
+    <option value="2">★★ — плохо</option>
+    <option value="1">★ — очень плохо</option>
+  </select>
+  <label>Отзыв</label>
+  <textarea id="rev-text" rows="3" placeholder="Расскажите, что понравилось..."></textarea>
+  <button class="btn" type="submit">Отправить</button>
+</form>
+</div>
+
+<section class="section">
+<h2>Частые вопросы</h2>
+<div class="faq-item">
+  <div class="faq-q">Можно ли заказать торт на день рождения? <span>+</span></div>
+  <div class="faq-a">Да, торты делаем на заказ от 1 кг. Нужна заявка минимум за 3 дня: позвоните или напишите на hello@hkarusel.ru — обсудим начинку, вес и оформление.</div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Есть ли доставка по Оренбургу? <span>+</span></div>
+  <div class="faq-a">Да, доставляем бесплатно при заказе от 1000 ₽. По центру города привозим за 2 часа, в отдалённые районы — на следующий день.</div>
+</div>
+<div class="faq-item">
+  <div class="faq-q">Работаете ли вы в праздники? <span>+</span></div>
+  <div class="faq-a">Работаем ежедневно с 7:00 до 21:00, включая праздники. Единственный выходной в году — 1 января.</div>
+</div>
+</section>
+
+<footer class="footer">
+<div class="footer-cols">
+  <div>
+    <h4>Пекарня</h4>
+    <a href="catalog.html">Каталог</a><br>
+    <a href="about.html">О нас</a><br>
+    <a href="contacts.html">Доставка и оплата</a>
+  </div>
+  <div>
+    <h4>Контакты</h4>
+    <span style="color:var(--muted);font-size:15px">
+      +7 (3532) 55-14-88<br>
+      hello@hkarusel.ru<br>
+      ул. Пролетарская, 14, Оренбург<br>
+      Ежедневно 7:00–21:00
+    </span>
+  </div>
+  <div>
+    <h4>О пекарне</h4>
+    <a href="about.html">История</a><br>
+    <a href="about.html">Принципы</a><br>
+    <a href="about.html">Наш путь</a>
+  </div>
+</div>
+<div class="footer-watermark">ХЛЕБНАЯ КАРУСЕЛЬ</div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

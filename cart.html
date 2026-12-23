@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Корзина — Хлебная карусель</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="cart-page">
+
+<header class="header">
+<a href="index.html"><img src="img/logo.png" alt="Хлебная карусель" class="logo"></a>
+<nav class="menu">
+  <a href="catalog.html">Каталог</a>
+  <a href="about.html">О пекарне</a>
+  <a href="index.html#reviews">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+</nav>
+<div class="header-actions">
+  <a href="cart.html" class="cart-link" title="Корзина">
+    🛒<span class="cart-badge" id="cart-badge">0</span>
+  </a>
+  <a class="btn btn-header" href="login.html">Вход</a>
+  <button class="btn btn-outline btn-small" id="logout-btn" style="display:none">Выход</button>
+</div>
+</header>
+
+<section class="section" style="padding-bottom:0">
+<h2>Корзина</h2>
+<p style="color:var(--muted)" id="cart-count"></p>
+</section>
+
+<div class="cart-layout">
+<div id="cart-items"></div>
+
+<div class="total-card">
+  <h3 style="margin-bottom:14px">Итого</h3>
+  <div class="line"><span>Товары</span><span id="cart-sum"></span></div>
+  <div class="line"><span>Скидка гостя</span><span>0 ₽</span></div>
+  <div class="line"><span>Доставка</span><span>бесплатно</span></div>
+  <hr style="border:none;border-top:1.2px solid var(--border);margin:14px 0">
+  <div class="line"><b>К оплате</b><b class="big" id="cart-total"></b></div>
+
+  <div class="pay-note">💳 Оплата при получении — наличными или картой курьеру</div>
+
+  <label>Телефон</label>
+  <input type="tel" id="order-phone" placeholder="+7 (___) ___-__-__">
+  <label>Адрес доставки</label>
+  <input type="text" id="order-address" placeholder="ул. Пролетарская, 14">
+
+  <button class="btn" id="checkout-btn" style="width:100%">Оформить заказ</button>
+</div>
+</div>
+
+<footer class="footer">
+<div class="footer-cols">
+  <div>
+    <h4>Пекарня</h4>
+    <a href="catalog.html">Каталог</a><br>
+    <a href="about.html">О нас</a><br>
+    <a href="contacts.html">Доставка и оплата</a>
+  </div>
+  <div>
+    <h4>Контакты</h4>
+    <span style="color:var(--muted);font-size:15px">
+      +7 (3532) 55-14-88<br>
+      hello@hkarusel.ru<br>
+      ул. Пролетарская, 14, Оренбург<br>
+      Ежедневно 7:00–21:00
+    </span>
+  </div>
+  <div>
+    <h4>О пекарне</h4>
+    <a href="about.html">История</a><br>
+    <a href="about.html">Принципы</a><br>
+    <a href="about.html">Наш путь</a>
+  </div>
+</div>
+<div class="footer-watermark">ХЛЕБНАЯ КАРУСЕЛЬ</div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Админ-панель — Хлебная карусель</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="admin">
+<aside class="admin-sidebar">
+  <img src="img/logo.png" alt="Логотип" class="logo">
+  <nav>
+    <a href="#" data-sec="overview" class="active">Обзор</a>
+    <a href="#" data-sec="orders">Заказы</a>
+    <a href="#" data-sec="products">Товары</a>
+    <a href="#" data-sec="reviews">Отзывы</a>
+    <a href="#" data-sec="users">Пользователи</a>
+  </nav>
+  <a href="index.html" class="admin-back">← На сайт</a>
+  <button class="btn btn-outline btn-small" id="admin-logout" style="margin:14px auto;display:block">Выход</button>
+</aside>
+
+<main class="admin-main">
+  <h2 id="sec-title">Обзор</h2>
+
+  <section id="sec-overview">
+    <div class="kpi-row">
+      <div class="kpi"><small>Заказов всего</small><b id="kpi-orders">—</b></div>
+      <div class="kpi"><small>Новых заказов</small><b id="kpi-new">—</b></div>
+      <div class="kpi"><small>Выручка</small><b id="kpi-revenue">—</b></div>
+      <div class="kpi"><small>Товаров</small><b id="kpi-products">—</b></div>
+      <div class="kpi"><small>Покупателей</small><b id="kpi-users">—</b></div>
+      <div class="kpi"><small>Отзывов на модерации</small><b id="kpi-reviews">—</b></div>
+    </div>
+  </section>
+
+  <section id="sec-orders" style="display:none">
+    <p style="color:var(--muted)">Меняйте статус заказа прямо в списке — покупатель увидит его в личном кабинете.</p>
+    <table>
+      <thead>
+        <tr><th>№</th><th>Дата</th><th>Клиент</th><th>Телефон</th><th>Адрес</th><th>Состав</th><th>Сумма</th><th>Статус</th></tr>
+      </thead>
+      <tbody id="orders-body"></tbody>
+    </table>
+  </section>
+
+  <section id="sec-products" style="display:none">
+    <form id="product-form" class="admin-form">
+      <input type="hidden" id="pf-id">
+      <label>Название</label>
+      <input type="text" id="pf-name" required>
+      <label>Категория</label>
+      <select id="pf-cat"></select>
+      <label>Цена, ₽</label>
+      <input type="number" id="pf-price" required>
+      <label>Описание</label>
+      <textarea id="pf-desc" rows="2"></textarea>
+      <label>Файл фото (в папке img)</label>
+      <input type="text" id="pf-image" placeholder="croissant.jpg">
+      <label>Вес, г</label>
+      <input type="number" id="pf-weight">
+      <div>
+        <button class="btn" type="submit">Сохранить товар</button>
+        <button class="btn btn-outline btn-small" type="button" id="pf-cancel" style="display:none">Отмена</button>
+      </div>
+    </form>
+
+    <table>
+      <thead>
+        <tr><th>№</th><th>Фото</th><th>Название</th><th>Категория</th><th>Цена</th><th></th></tr>
+      </thead>
+      <tbody id="products-body"></tbody>
+    </table>
+  </section>
+
+  <section id="sec-reviews" style="display:none">
+    <table>
+      <thead>
+        <tr><th>№</th><th>Автор</th><th>Оценка</th><th>Текст</th><th>Статус</th><th></th></tr>
+      </thead>
+      <tbody id="reviews-body"></tbody>
+    </table>
+  </section>
+
+  <section id="sec-users" style="display:none">
+    <table>
+      <thead>
+        <tr><th>№</th><th>Имя</th><th>E-mail</th><th>Роль</th><th>Регистрация</th></tr>
+      </thead>
+      <tbody id="users-body"></tbody>
+    </table>
+  </section>
+</main>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

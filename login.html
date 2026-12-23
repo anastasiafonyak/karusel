@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вход — Хлебная карусель</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="login-page">
+
+<header class="header">
+<a href="index.html"><img src="img/logo.png" alt="Хлебная карусель" class="logo"></a>
+<nav class="menu">
+  <a href="catalog.html">Каталог</a>
+  <a href="about.html">О пекарне</a>
+  <a href="index.html#reviews">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+</nav>
+<div class="header-actions">
+  <a href="cart.html" class="cart-link" title="Корзина">
+    🛒<span class="cart-badge" id="cart-badge">0</span>
+  </a>
+  <a class="btn btn-header" href="login.html">Вход</a>
+  <button class="btn btn-outline btn-small" id="logout-btn" style="display:none">Выход</button>
+</div>
+</header>
+
+<div class="auth">
+<div class="auth-card">
+  <h2 style="text-align:center">Вход</h2>
+
+  <div class="tabs">
+    <button class="tab active" id="tab-login">Вход</button>
+    <button class="tab" id="tab-register">Регистрация</button>
+  </div>
+
+  <form id="form-login">
+    <label>E-mail</label>
+    <input type="email" id="login-email" placeholder="anna@mail.ru" required>
+    <label>Пароль</label>
+    <input type="password" id="login-pass" placeholder="••••••••" required>
+    <button class="btn" type="submit">Войти</button>
+  </form>
+
+  <form id="form-register" style="display:none">
+    <label>Имя</label>
+    <input type="text" id="reg-name" placeholder="Анна" required>
+    <label>E-mail</label>
+    <input type="email" id="reg-email" placeholder="anna@mail.ru" required>
+    <label>Пароль</label>
+    <input type="password" id="reg-pass" placeholder="минимум 6 символов" required>
+    <button class="btn" type="submit">Зарегистрироваться</button>
+  </form>
+</div>
+</div>
+
+<footer class="footer">
+<div class="footer-cols">
+  <div>
+    <h4>Пекарня</h4>
+    <a href="catalog.html">Каталог</a><br>
+    <a href="about.html">О нас</a><br>
+    <a href="contacts.html">Доставка и оплата</a>
+  </div>
+  <div>
+    <h4>Контакты</h4>
+    <span style="color:var(--muted);font-size:15px">
+      +7 (3532) 55-14-88<br>
+      hello@hkarusel.ru<br>
+      ул. Пролетарская, 14, Оренбург<br>
+      Ежедневно 7:00–21:00
+    </span>
+  </div>
+  <div>
+    <h4>О пекарне</h4>
+    <a href="about.html">История</a><br>
+    <a href="about.html">Принципы</a><br>
+    <a href="about.html">Наш путь</a>
+  </div>
+</div>
+<div class="footer-watermark">ХЛЕБНАЯ КАРУСЕЛЬ</div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

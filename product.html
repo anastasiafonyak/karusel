@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Товар — Хлебная карусель</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="product-page">
+
+<header class="header">
+<a href="index.html"><img src="img/logo.png" alt="Хлебная карусель" class="logo"></a>
+<nav class="menu">
+  <a href="catalog.html">Каталог</a>
+  <a href="about.html">О пекарне</a>
+  <a href="index.html#reviews">Отзывы</a>
+  <a href="contacts.html">Контакты</a>
+</nav>
+<div class="header-actions">
+  <a href="cart.html" class="cart-link" title="Корзина">
+    🛒<span class="cart-badge" id="cart-badge">0</span>
+  </a>
+  <a class="btn btn-header" href="login.html">Вход</a>
+  <button class="btn btn-outline btn-small" id="logout-btn" style="display:none">Выход</button>
+</div>
+</header>
+
+<div class="crumbs"><span id="p-crumb">Каталог</span></div>
+
+<section class="product">
+<div>
+  <div class="product-img">
+    <img id="p-img" src="img/placeholder.jpg" alt="">
+  </div>
+</div>
+<div>
+  <h2 id="p-name" style="margin-bottom:12px"></h2>
+  <div style="color:var(--orange);font-weight:700">★★★★★ <span style="color:var(--gray);font-weight:400">4,9 · 127 оценок</span></div>
+  <p id="p-desc" style="color:var(--muted);margin:16px 0"></p>
+  <div id="p-price" style="font-size:clamp(24px,2.6vw,34px);font-weight:700;color:var(--orange);margin-bottom:20px"></div>
+  <div>
+    <span class="qty">
+      <button id="p-minus">−</button>
+      <span id="p-qty">1</span>
+      <button id="p-plus">+</button>
+    </span>
+    <button class="btn" id="p-add">В корзину</button>
+  </div>
+  <h3 style="margin-top:24px">Характеристики</h3>
+  <table class="chars">
+    <tr><td>Вес</td><td id="p-weight"></td></tr>
+    <tr><td>Калорийность</td><td id="p-kcal"></td></tr>
+    <tr><td>Свежесть</td><td>испечён сегодня в 6:40</td></tr>
+    <tr><td>Хранение</td><td>24 часа при комнатной температуре</td></tr>
+  </table>
+</div>
+</section>
+
+<section class="section">
+<h2>С этим часто берут</h2>
+<div class="grid" id="also-grid"></div>
+</section>
+
+<footer class="footer">
+<div class="footer-cols">
+  <div>
+    <h4>Пекарня</h4>
+    <a href="catalog.html">Каталог</a><br>
+    <a href="about.html">О нас</a><br>
+    <a href="contacts.html">Доставка и оплата</a>
+  </div>
+  <div>
+    <h4>Контакты</h4>
+    <span style="color:var(--muted);font-size:15px">
+      +7 (3532) 55-14-88<br>
+      hello@hkarusel.ru<br>
+      ул. Пролетарская, 14, Оренбург<br>
+      Ежедневно 7:00–21:00
+    </span>
+  </div>
+  <div>
+    <h4>О пекарне</h4>
+    <a href="about.html">История</a><br>
+    <a href="about.html">Принципы</a><br>
+    <a href="about.html">Наш путь</a>
+  </div>
+</div>
+<div class="footer-watermark">ХЛЕБНАЯ КАРУСЕЛЬ</div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
